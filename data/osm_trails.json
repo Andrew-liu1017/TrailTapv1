@@ -47220,16 +47220,12 @@
   "type": "way",
   "id": 955923212,
   "bounds": {
-   "minlat": 41.6214878,
-   "minlon": -83.6120796,
-   "maxlat": 41.6215087,
-   "maxlon": -83.6116956
+   "minlat": 41.6214956,
+   "minlon": -83.6119419,
+   "maxlat": 41.6215044,
+   "maxlon": -83.6117871
   },
   "geometry": [
-   {
-    "lat": 41.6214878,
-    "lon": -83.6120796
-   },
    {
     "lat": 41.6214956,
     "lon": -83.6119419
@@ -47237,10 +47233,6 @@
    {
     "lat": 41.6215044,
     "lon": -83.6117871
-   },
-   {
-    "lat": 41.6215087,
-    "lon": -83.6116956
    }
   ],
   "tags": {
@@ -72599,6 +72591,137 @@
    "oneway": "no",
    "segregated": "no",
    "surface": "paved"
+  }
+ },
+ {
+  "type": "way",
+  "id": 1595369451,
+  "bounds": {
+   "minlat": 41.6777459,
+   "minlon": -83.7421746,
+   "maxlat": 41.6815194,
+   "maxlon": -83.7355284
+  },
+  "geometry": [
+   {
+    "lat": 41.6777484,
+    "lon": -83.7421746
+   },
+   {
+    "lat": 41.6777459,
+    "lon": -83.7420765
+   },
+   {
+    "lat": 41.6786543,
+    "lon": -83.7408572
+   },
+   {
+    "lat": 41.6785818,
+    "lon": -83.7401781
+   },
+   {
+    "lat": 41.6785891,
+    "lon": -83.739625
+   },
+   {
+    "lat": 41.6788137,
+    "lon": -83.739101
+   },
+   {
+    "lat": 41.6789949,
+    "lon": -83.7388391
+   },
+   {
+    "lat": 41.6793717,
+    "lon": -83.7381308
+   },
+   {
+    "lat": 41.6793935,
+    "lon": -83.7376068
+   },
+   {
+    "lat": 41.6794732,
+    "lon": -83.7369276
+   },
+   {
+    "lat": 41.6795022,
+    "lon": -83.7362484
+   },
+   {
+    "lat": 41.6798065,
+    "lon": -83.7359282
+   },
+   {
+    "lat": 41.6815194,
+    "lon": -83.7355284
+   }
+  ],
+  "tags": {
+   "access": "no",
+   "highway": "cycleway",
+   "name": "University-Parks Trail"
+  }
+ },
+ {
+  "type": "way",
+  "id": 1595870224,
+  "bounds": {
+   "minlat": 41.6214878,
+   "minlon": -83.6120796,
+   "maxlat": 41.6214956,
+   "maxlon": -83.6119419
+  },
+  "geometry": [
+   {
+    "lat": 41.6214878,
+    "lon": -83.6120796
+   },
+   {
+    "lat": 41.6214956,
+    "lon": -83.6119419
+   }
+  ],
+  "tags": {
+   "bicycle": "designated",
+   "crossing:island": "no",
+   "crossing:markings": "lines",
+   "cycleway": "crossing",
+   "foot": "designated",
+   "highway": "cycleway",
+   "name": "Arlington Sidepath",
+   "surface": "asphalt",
+   "tactile_paving": "yes"
+  }
+ },
+ {
+  "type": "way",
+  "id": 1595870226,
+  "bounds": {
+   "minlat": 41.6215044,
+   "minlon": -83.6117871,
+   "maxlat": 41.6215087,
+   "maxlon": -83.6116956
+  },
+  "geometry": [
+   {
+    "lat": 41.6215044,
+    "lon": -83.6117871
+   },
+   {
+    "lat": 41.6215087,
+    "lon": -83.6116956
+   }
+  ],
+  "tags": {
+   "bicycle": "designated",
+   "crossing:island": "no",
+   "crossing:markings": "lines",
+   "cycleway": "crossing",
+   "foot": "designated",
+   "highway": "cycleway",
+   "name": "Arlington Sidepath",
+   "surface": "asphalt",
+   "tactile_paving": "yes"
   }
  }
 ]
